@@ -14,3 +14,5 @@ Missing description
 
 `public void run()`: 
 Missing description
+
+### UML Class diagram
