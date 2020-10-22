@@ -43,7 +43,7 @@ Missing
 - [#6 Create lobby](https://github.com/niiicolai/med3-miniproject-server/issues/6)
 - [#7 Close lobby](https://github.com/niiicolai/med3-miniproject-server/issues/7)
 - [#9 Cache lobby print writers in a list](https://github.com/niiicolai/med3-miniproject-server/issues/9)
-- [#12 Cache lobby print writers in a list](https://github.com/niiicolai/med3-miniproject-server/issues/12)
+- [#12 Broadcast message with DateTime and name to the list of lobby print writers](https://github.com/niiicolai/med3-miniproject-server/issues/12)
 
 ### Retrospective summary:
 Missing
