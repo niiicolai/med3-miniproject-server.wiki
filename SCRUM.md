@@ -23,6 +23,7 @@ The close connection couldn't be completed without some functionality for readin
 - [#2 Close connection (Moved from sprint 1)](https://github.com/niiicolai/med3-miniproject-server/issues/2)
 - [#3 Command Handler](https://github.com/niiicolai/med3-miniproject-server/issues/3)
 - [#10 Update the handler to use print writer instead of DataOutputStream](https://github.com/niiicolai/med3-miniproject-server/issues/10)
+- [#11 Save client name functionality](https://github.com/niiicolai/med3-miniproject-server/issues/11)
 
 ### Retrospective summary:
 Missing
@@ -42,6 +43,7 @@ Missing
 - [#6 Create lobby](https://github.com/niiicolai/med3-miniproject-server/issues/6)
 - [#7 Close lobby](https://github.com/niiicolai/med3-miniproject-server/issues/7)
 - [#9 Cache lobby print writers in a list](https://github.com/niiicolai/med3-miniproject-server/issues/9)
+- [#12 Cache lobby print writers in a list](https://github.com/niiicolai/med3-miniproject-server/issues/12)
 
 ### Retrospective summary:
 Missing
