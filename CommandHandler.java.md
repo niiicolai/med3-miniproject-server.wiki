@@ -8,3 +8,5 @@ Missing description
 
 `public boolean isStopped()`: 
 Missing description
+
+### UML Class diagram
