@@ -5,13 +5,13 @@ After each sprint, the group members had a meeting where each of the completed u
 The meeting also contained an evaluation of the next sprint related to assigning members to planned user-stories and to see if new has been revealed.
 
 ## Sprint 1
-- [#1 Listen for connection](#1)
-- [#2 Close connection](#2)
+- [#1 Listen for connection](https://github.com/niiicolai/med3-miniproject-server/issues/1)
+- [#2 Close connection](https://github.com/niiicolai/med3-miniproject-server/issues/2)
 ### Retrospective summary:
 Missing
 
 ## Sprint 2
-- [#3 Command Handler](#3)
+- [#3 Command Handler](https://github.com/niiicolai/med3-miniproject-server/issues/3)
 ### Retrospective summary:
 Missing
 
