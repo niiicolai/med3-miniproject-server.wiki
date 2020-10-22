@@ -8,9 +8,10 @@ The meeting also contained an evaluation of the next sprint related to assigning
 - [#1 Listen for connection](https://github.com/niiicolai/med3-miniproject-server/issues/1)
 - [#2 Close connection](https://github.com/niiicolai/med3-miniproject-server/issues/2)
 ### Retrospective summary:
-Missing
+The close connection couldn't be completed without some functionality for reading an exit command. (Moved to sprint 2)
 
 ## Sprint 2
+- [#2 Close connection (Moved from sprint 1)](https://github.com/niiicolai/med3-miniproject-server/issues/2)
 - [#3 Command Handler](https://github.com/niiicolai/med3-miniproject-server/issues/3)
 ### Retrospective summary:
 Missing
