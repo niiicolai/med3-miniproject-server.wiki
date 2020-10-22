@@ -13,13 +13,35 @@ The close connection couldn't be completed without some functionality for readin
 ## Sprint 2
 - [#2 Close connection (Moved from sprint 1)](https://github.com/niiicolai/med3-miniproject-server/issues/2)
 - [#3 Command Handler](https://github.com/niiicolai/med3-miniproject-server/issues/3)
+
+##### First Edition
+- [#2 Close connection (Moved from sprint 1)](https://github.com/niiicolai/med3-miniproject-server/issues/2)
+- [#3 Command Handler](https://github.com/niiicolai/med3-miniproject-server/issues/3)
+
+##### Second Edition
+- **Sprint update:** Update the handler to use print writer instead of DataOutputStream with autoFlush=true.
+- [#2 Close connection (Moved from sprint 1)](https://github.com/niiicolai/med3-miniproject-server/issues/2)
+- [#3 Command Handler](https://github.com/niiicolai/med3-miniproject-server/issues/3)
+- [#10 Update the handler to use print writer instead of DataOutputStream](https://github.com/niiicolai/med3-miniproject-server/issues/10)
+
 ### Retrospective summary:
 Missing
 
 ## Sprint 3
-- [#4 Join lobby](#4)
-- [#5 Find lobby](#5)
-- [#6 Create lobby](#6)
-- [#7 Close lobby](#7)
+
+##### First Edition
+- [#4 Join lobby](https://github.com/niiicolai/med3-miniproject-server/issues/4)
+- [#5 Find lobby](https://github.com/niiicolai/med3-miniproject-server/issues/5)
+- [#6 Create lobby](https://github.com/niiicolai/med3-miniproject-server/issues/6)
+- [#7 Close lobby](https://github.com/niiicolai/med3-miniproject-server/issues/7)
+
+##### Second Edition
+- **Sprint update:** To be able to broadcast messages, each lobby should contain a list of printwriters.
+- [#4 Join lobby](https://github.com/niiicolai/med3-miniproject-server/issues/4)
+- [#5 Find lobby](https://github.com/niiicolai/med3-miniproject-server/issues/5)
+- [#6 Create lobby](https://github.com/niiicolai/med3-miniproject-server/issues/6)
+- [#7 Close lobby](https://github.com/niiicolai/med3-miniproject-server/issues/7)
+- [#9 Cache lobby print writers in a list](https://github.com/niiicolai/med3-miniproject-server/issues/9)
+
 ### Retrospective summary:
 Missing
