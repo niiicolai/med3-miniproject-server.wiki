@@ -3,7 +3,13 @@ Missing description
 ### Install & usage
 Missing description
 
-### Client.java
+### NetworkService.java
+Missing description
+
+### Handler.java
+Missing description
+
+### CommandHandler.java
 Missing description
 
 ### UML Use case diagram
