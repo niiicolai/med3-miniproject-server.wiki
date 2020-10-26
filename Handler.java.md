@@ -16,4 +16,4 @@ Is the handler constructor that includes the socket endpoint, so it can be calle
 Is a method from the runnable interface that creates a thread causing the `run()` method to seperately execute a thread.
 
 ### UML Class diagram
-![](https://ibb.co/LkQVLF0)
+<a href="https://ibb.co/LkQVLF0"><img src="https://i.ibb.co/r7bDCjQ/Handler-class-diagram.png" alt="Handler-class-diagram" border="0" /></a>
