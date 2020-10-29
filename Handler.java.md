@@ -3,13 +3,20 @@ Summary: The Handler recieves, processes and writes out messages based on what i
 `private Socket socket`: 
 Is an endpoint for a two way communication, usually from a client and a server, which has an identification number of which it can respond to.
 
+`private int id`:
+
+
 `private String clientMsg`: 
 Is a client message that the handler responds to when sent from client to server.
 
 `private String serverMsg`: 
 Is a server message sent to the client after processing client message.
 
-`public Handler(Socket socket)`: 
+`private PrintWriter writer`:
+
+`private Lobby lobby = null`:
+
+`public Handler(int id, Socket socket)`: 
 Is the handler constructor that includes the socket endpoint, so it can be called upon with the same identification number. 
 
 `public void run()`: 
