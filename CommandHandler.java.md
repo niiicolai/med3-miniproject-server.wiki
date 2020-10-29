@@ -1,12 +1,29 @@
-Missing class summary
+### Class Summary
+The CommandHandler.java class processes all the messages recieved to the handler from the client and calls the appropiate functions from other classes in order to execute the commands when asked for by the handler.   
 
 `public CommandHandler()`: 
-Missing description
+Is the empty constructor for the CommandHandler class.
 
-`String process(String stringCmd)`: 
-Missing description
+`public String process(String stringCmd, Handler handler)`: 
+Is the method that processes the client message written in the terminal and sent to the server.
+
+Specifically it checks if the client is in a lobby and is with an ID, and responds to the client message accordingly.
+
+* The command "Join" calls the lobby class function join and will provide a lobby if available.
+* The command "Create" calls the lobby class function create and will create a new lobby with a new label which the client now is connected to.
+* The command "Find" calls the lobby class find will show the list of all active lobbies available lobbies.
+* The command "Help" calls the help function which will provide a guide on how to use the commands available. 
+* The command "Exit" calls the stop function which will return a parting message and close the client's connection.
+* Any other commands will return a message to the client that the command is invalid and suggest the help command.
+
+`private String help(Handler handler)`: 
+Is a function that returns a message to client which includes all the command instructions available.
+
+`private String stop(Handler handler)`: 
+Is a function that returns the boolean stopped to true, and returns a parting message to the client.
 
 `public boolean isStopped()`: 
-Missing description
+is a function that returns stopped to the CommandHandler.
 
 ### UML Class diagram
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/DtZtwvL/Command-Handler-class-diagram.png" alt="Command-Handler-class-diagram" border="0"></a>
