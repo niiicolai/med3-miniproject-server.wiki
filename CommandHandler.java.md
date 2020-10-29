@@ -2,7 +2,7 @@
 The CommandHandler.java class processes all the messages recieved to the handler from the client and calls the appropiate functions from other classes in order to execute the commands when asked for by the handler.   
 
 `public CommandHandler()`: 
-Is the empty constructor for the CommandHandler class.
+Is the CommandHandler's no-arg constructor which does not accept any parameters. 
 
 `public String process(String stringCmd, Handler handler)`: 
 Is the method that processes the client message written in the terminal and sent to the server.
