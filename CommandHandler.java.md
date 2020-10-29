@@ -13,6 +13,7 @@ Specifically it checks if the client is in a lobby and is with an ID, and respon
 * The command "Create" calls the lobby class function create and will create a new lobby with a new label which the client now is connected to.
 * The command "Find" calls the lobby class find will show the list of all active lobbies available lobbies.
 * The command "Help" calls the help function which will provide a guide on how to use the commands available. 
+* The command "Leave" can only be used once in a Lobby. "Leave" calls the lobby class function leave and will attempt to leave the current lobby
 * The command "Exit" calls the stop function which will return a parting message and close the client's connection.
 * Any other commands will return a message to the client that the command is invalid and suggest the help command.
 
@@ -20,10 +21,10 @@ Specifically it checks if the client is in a lobby and is with an ID, and respon
 Is a function that returns a message to client which includes all the command instructions available.
 
 `private String stop(Handler handler)`: 
-Is a function that returns isStopped true, and sends a parting message to the client as well as attempting to leave any current lobby.
+Is a function that sets stopped to true, and returns "Goodbye" as a message to the client as well as attempting to leave any current lobby.
 
 `public boolean isStopped()`: 
-is a function that returns stopped to the CommandHandler so it knows the process is done.
+is a function that returns true if recieved the Exit method from the client.
 
 ### UML Class diagram
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/DtZtwvL/Command-Handler-class-diagram.png" alt="Command-Handler-class-diagram" border="0"></a>
