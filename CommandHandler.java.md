@@ -20,10 +20,10 @@ Specifically it checks if the client is in a lobby and is with an ID, and respon
 Is a function that returns a message to client which includes all the command instructions available.
 
 `private String stop(Handler handler)`: 
-Is a function that returns the boolean stopped to true, and returns a parting message to the client.
+Is a function that returns isStopped true, and sends a parting message to the client as well as attempting to leave any current lobby.
 
 `public boolean isStopped()`: 
-is a function that returns stopped to the CommandHandler.
+is a function that returns stopped to the CommandHandler so it knows the process is done.
 
 ### UML Class diagram
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/DtZtwvL/Command-Handler-class-diagram.png" alt="Command-Handler-class-diagram" border="0"></a>
