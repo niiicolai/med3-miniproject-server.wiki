@@ -31,7 +31,7 @@ is a function that returns true if recieved the Exit method from the client.
 
 ### Example on how to use CommandHandler class
 
-When using the CommandHandler, it requires to make an instance of the class and get a respence by calling the process method by a command and handler. When using the process function, the handler may join, create or exit the server depending on what the command string is recieved to the process function. When run, the process function will return a response which normally would be sent to the client. 
+When using the CommandHandler, it requires to make an instance of the class and get a response by calling the process method by a command and handler. When using the process function, the handler will join, create or leave a lobby or exit the server depending on what the command string is recieved to the process function. When run, the process function will return a response which normally would be sent to the client. 
 
 ```java
 // handler = Handler
