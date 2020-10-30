@@ -1,7 +1,7 @@
 Missing class summary
 
 `private ServerSocket serverSocket`: 
-Missing description
+Server socket which is used to bind to a specific port from the client
 
 `private ExecutorService executorService`: 
 Missing description
