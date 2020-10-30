@@ -43,3 +43,6 @@ Is a method used to remove clients from lobbies, returns messages depending if t
 
 `public String Date()`:
 returns date in String to be used in the broadcast method.
+
+### UML Lobby Class diagram
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/zXfLfDM/Lobby-class-diagram.png" alt="Lobby-class-diagram" border="0"></a>
