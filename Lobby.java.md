@@ -1,3 +1,5 @@
+###Class summary
+
 The lobby class handles communication to the clients that are connected to the server that wish to join a lobby, create a lobby, leave a lobby or find lobbies.
 
 `private Int id`:
