@@ -14,6 +14,8 @@ Is an array containing the Handler class.
 `public static ArrayList<Lobby>`:
 Is an array containing the Lobby class.
 
+
+
 `public Lobby()`: 
 Is the constructor for the Lobby class. Contains the id for the individual lobbies.
 
