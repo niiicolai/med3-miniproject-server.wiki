@@ -47,4 +47,4 @@ Is the method that adds the new lobby to the server. The client joins the lobby 
 returns date in String to be used in the broadcast method.
 
 ### UML Lobby Class diagram
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/zXfLfDM/Lobby-class-diagram.png" alt="Lobby-class-diagram" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/5nXWYgm/Lobby-class-diagram.png" alt="Lobby-class-diagram" border="0"></a>
