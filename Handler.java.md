@@ -34,4 +34,4 @@ Is a method from the runnable interface that creates a thread causing the `run()
 
 
 ### UML Class diagram
-<a href="https://ibb.co/LkQVLF0"><img src="https://i.ibb.co/r7bDCjQ/Handler-class-diagram.png" alt="Handler-class-diagram" border="0" /></a>
+<a href="https://ibb.co/xDbmpmb"><img src="https://i.ibb.co/kxT3R3T/handler-uml.png" alt="handler-uml" border="0"></a>
