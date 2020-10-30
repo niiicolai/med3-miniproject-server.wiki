@@ -1,1 +1,2 @@
-Lorem ipsum dollorem 
+The lobby class handles communication to the clients that are connected to the server that wish to join a lobby, create a lobby, leave a lobby or find lobbies.
+´Private Int id` Is an integer that is used to declare the individual id to the different lobbies
