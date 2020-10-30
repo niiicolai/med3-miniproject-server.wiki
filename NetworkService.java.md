@@ -13,3 +13,4 @@ Missing description
 Missing description
 
 ### UML Class diagram
+<a href="https://ibb.co/YkNB2mr"><img src="https://i.ibb.co/QNJv9L5/networkservice-uml.png" alt="networkservice-uml" border="0"></a>
