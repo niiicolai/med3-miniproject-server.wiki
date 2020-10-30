@@ -3,7 +3,7 @@
 The lobby class handles communication to the clients that are connected to the server that wish to join a lobby, create a lobby, leave a lobby or find lobbies.
 
 `private Int id`:
- Is an integer that is used to declare the individual id to the different lobbies
+Is an integer that is used to declare the individual id to the different lobbies
 
 `public static int nextID`:
 Is an integer assigned for the lobby when it is created.
@@ -32,7 +32,7 @@ Is a method used to send received messages from one client out to other clients.
 Is a method that allows the clients to join specific lobbies.
 
 `public static String join()`:
-Is a method that creates the new lobby if it doesn’t exist and sends  a message to the user joining the lobby.
+Is a method that creates the new lobby if it doesn’t exist and sends a message to the user joining the lobby.
 
 `public static String find()`:
 Is a method that allows the client to search for available lobbies.
