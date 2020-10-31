@@ -1,4 +1,5 @@
-Missing class summary
+**Class summary**
+The NetworkService class is where the server side of the socket is programmed, here a socket is instantiated and bound to a port to communicate with the client. 
 
 `private ServerSocket serverSocket`: 
 Server socket which is used to bind to a specific port from the client.
