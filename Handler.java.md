@@ -23,15 +23,19 @@ Is the handler constructor that includes the socket endpoint, so it can be calle
 Is a method from the runnable interface that creates a thread causing the `run()` method to seperately execute a thread.
 
 `public int getID()`:
+a getter for the id
 
 `public void message(String msg)`:
+a method used to send messages, it contains the argument String msg
 
 `public void welcome()`:
+a method which contains the message "welcome to the server" 
 
 `public Lobby getLobby()`:
+a getter for Lobby
 
 `public void setLobby(Lobby lobby)`:
-
+a setter for Lobby 
 
 ### UML Class diagram
 <a href="https://ibb.co/xDbmpmb"><img src="https://i.ibb.co/kxT3R3T/handler-uml.png" alt="handler-uml" border="0"></a>
