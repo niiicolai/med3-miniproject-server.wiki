@@ -13,8 +13,10 @@ Is a client message that the handler responds to when sent from client to server
 Is a server message sent to the client after processing client message.
 
 `private PrintWriter writer`:
+here writer is declared as type PrintWriter. this field is used in the Handlers Constructor. 
 
 `private Lobby lobby = null`:
+this lobby field is declared null, so the program has a value to start from when the program is first opened up and no lobbies are used. 
 
 `public Handler(int id, Socket socket)`: 
 Is the handler constructor that includes the socket endpoint, so it can be called upon with the same identification number. 
