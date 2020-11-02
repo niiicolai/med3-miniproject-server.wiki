@@ -47,6 +47,7 @@ a getter for Lobby
 a setter for Lobby 
 
 `public String getFormattedName()`:
+a getter for the string formattedName
 
 ## Usage
 Missing Description
