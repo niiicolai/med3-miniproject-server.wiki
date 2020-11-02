@@ -1,1 +1,4 @@
-Missing description
+To enable internet communication between the server and client, the server provides a TCP service using the `ServerSocket` class, which the client connects to, using the `Socket` class. The TCP protocol delivers a stream-based reliable connection between the two endpoints and ensures data will be delivered in order. This protocol was chosen for the project for the same reasons because it is important that the chat messages were delivered to the lobby members.
+
+When the server starts it occupies a port for the TCP service, which can range from 1025-65536. 
+The default port used for the server in this project is `6666`, and the hostname is `localhost`.
