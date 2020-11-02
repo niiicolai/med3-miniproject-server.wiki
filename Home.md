@@ -11,7 +11,7 @@ A description of how to download, install, and use the server.
 SCRUM is used to manage this project, a more specified description of the process can be seen on the SCRUM page.
 
 ## [Communication Protocol](https://github.com/niiicolai/med3-miniproject-server/wiki/Communication-Protocol)
-Missing description
+To enable internet communication between the server and client, the server provides a TCP service using the ServerSocket class, which the client connects to, using the Socket class.
 
 ## [NetworkService.java](https://github.com/niiicolai/med3-miniproject-server/wiki/NetworkService.java)
 The NetworkService class is where the server-side of the socket is programmed, here a socket is instantiated and bound to a port to communicate with the client.
