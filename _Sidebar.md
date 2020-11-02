@@ -1,3 +1,7 @@
+**Location:** Server repository
+
+---
+
 - [Server](https://github.com/niiicolai/med3-miniproject-server/wiki)
   - [Install & usage](https://github.com/niiicolai/med3-miniproject-server/wiki/Install-&-usage)
   - [SCRUM](https://github.com/niiicolai/med3-miniproject-server/wiki/SCRUM)
