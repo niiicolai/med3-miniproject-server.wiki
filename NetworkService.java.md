@@ -15,17 +15,28 @@ Server socket which is used to bind to a specific port from the client.
 `private ExecutorService executorService`: 
 The executor service creates and maintains a reusable pool of threads for executing submitted tasks.
 
+`private static final String serverWelcomeMsg`:
+Is used when a client connects to the server and greets one with a welcome message and client no.
+
+`private static final String serverNumLobbiesMsg`:
+a string which informs how many lobbies there are currently. 
+
 ## Methods
 `public void run`: 
 Is a method from the runnable interface that creates a thread causing the run() method to seperately execute a thread.
 
 ## Usage
-Missing description
+The NetworkService class job is to instantiate a serversocket which can be used to connect with the client, the client gives a port number which is used to connect with the server. NetworkService instantiates a serverSocket and a threadpool. 
 ```java
-public NetworkService(int port, int poolSize) throws IOException {
-		serverSocket = new ServerSocket(port);
-		executorService = Executors.newFixedThreadPool(poolSize);
-	}
+try {
+  var port = 6666;
+  var threadPoolSize = 10;
+  var networkService = new NetworkService (port, threadPoolSize);
+  var serverThread = new Thread(networkService);
+  serverThread.start();
+} catch (IOException e) {
+  e.printStackTrace();
+}
 ```
 ### UML Class diagram
 <a href="https://ibb.co/B3Dz9W4"><img src="https://i.ibb.co/xLvCN9m/networkservice.png" alt="networkservice" border="0"></a>
