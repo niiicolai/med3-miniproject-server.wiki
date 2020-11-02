@@ -1,7 +1,14 @@
-### Class summary
-
+## Class summary
 The lobby class handles communication to the clients that are connected to the server that wish to join a lobby, create a lobby, leave a lobby or find lobbies.
 
+## Dependencies
+Missing Description
+
+## Constructors
+`public Lobby()`: 
+Is the constructor for the Lobby class. Contains the id for the individual lobbies.
+
+## Properties
 `private Int id`:
 Is an integer that is used to declare the individual id to the different lobbies
 
@@ -14,11 +21,7 @@ Is an array containing the Handler class.
 `public static ArrayList<lobby> Lobbies`:
 Is an array containing the Lobby class.
 
-Summary of methods.
-
-`public Lobby()`: 
-Is the constructor for the Lobby class. Contains the id for the individual lobbies.
-
+## Methods
 `public getID()`:
 Getter for the id. Is used by other classes.
 
@@ -46,5 +49,11 @@ Is the method that adds the new lobby to the server. The client joins the lobby 
 `public String Date()`:
 returns date in String to be used in the broadcast method.
 
-### UML Lobby Class diagram
+## Usage
+Missing Description
+```java
+//Example code goes here
+```
+
+## UML Lobby Class diagram
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/5nXWYgm/Lobby-class-diagram.png" alt="Lobby-class-diagram" border="0"></a>
