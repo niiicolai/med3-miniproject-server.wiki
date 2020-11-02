@@ -2,7 +2,7 @@
 The NetworkService class is where the server side of the socket is programmed, here a socket is instantiated and bound to a port to communicate with the client. 
 
 ## Dependencies
-NetworkService needs a port from the client to start
+NetworkService needs a port from the client to connect
 
 ## Constructors
 `public NetworkService(int port, int poolSize)`: 
