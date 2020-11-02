@@ -5,7 +5,7 @@ The lobby class handles communication to the clients that are connected to the s
 This class requires the `Handler.java` class, it does not function without it.
 
 ## Constructors
-`public Lobby()`: 
+`public Lobby(int id)`: 
 Is the constructor for the Lobby class. Contains the id for the individual lobbies.
 
 ## Properties
@@ -50,9 +50,31 @@ Is the method that adds the new lobby to the server. The client joins the lobby 
 returns date in String to be used in the broadcast method.
 
 ## Usage
-Missing Description
+When using the Lobby class, an instance of the class is created with an id, there is no, no-arg constructor. An ArrayList is created with the handler class objects. When using the Lobby class, the methods will be called corresponding to the input given by the client. This means that the Lobby class will open a new lobby close a lobby, join a lobby, or leave a lobby if it is what the client gives in input commands. This response will be sent to the client through the CommandHandler.
 ```java
-//Example code goes here
+public ArrayList<Handler> handlers = new ArrayList<Handler>();
+public static ArrayList<Lobby> lobbies = new ArrayList<Lobby>();
+
+	public static String join(int id, Handler handler) {
+		Lobby newLobby = null;
+		for (int i = 0; i < lobbies.size(); i++) {
+			var iLobby = lobbies.get(i);
+			if (iLobby.getID() == id) {
+				newLobby = iLobby;
+				break;
+			}
+		}
+
+		if (newLobby != null) {
+			newLobby.broadcast(handler, "joined the lobby");
+
+			handler.setLobby(newLobby);
+			newLobby.getHandlers().add(handler);
+			return "Welcome to lobby " + newLobby.getID();
+		} else {
+			return "Lobby not found!";
+		}
+	}
 ```
 
 ## UML Lobby Class diagram
