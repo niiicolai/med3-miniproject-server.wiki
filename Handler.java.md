@@ -2,7 +2,7 @@
 The Handler recieves, processes and writes out messages based on what is recieved from the client.
 
 ## Dependencies
-Handler is dependent on Networkservice.java 
+Handler is dependent on Networkservice
 
 ## Constructors
 `public Handler(int id, Socket socket)`: 
