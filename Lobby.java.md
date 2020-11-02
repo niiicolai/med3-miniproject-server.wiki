@@ -5,48 +5,48 @@ The lobby class handles communication to the clients that are connected to the s
 This class requires the `Handler.java` class, it does not function without it.
 
 ## Constructors
-`public Lobby(int id)`: 
+`public Lobby(int id)`: <br/>
 Is the constructor for the Lobby class. Contains the id for the individual lobbies.
 
 ## Properties
-`private Int id`:
+`private Int id`:<br/>
 Is an integer that is used to declare the individual id to the different lobbies
 
-`public static int nextID`:
+`public static int nextID`:<br/>
 A unique integer assigned for the lobby when it is created.
 
-`public static ArrayList<Handler> handlers`:
+`public static ArrayList<Handler> handlers`:<br/>
 An array containing the Handler class.
 
-`public static ArrayList<lobby> Lobbies`:
+`public static ArrayList<lobby> Lobbies`:<br/>
 An array containing the Lobby class.
 
 ## Methods
-`public getID()`:
+`public getID()`:<br/>
 Getter for the id. Is used by other classes.
 
-`public ArrayList<Handler> getHandlers()`:
+`public ArrayList<Handler> getHandlers()`:<br/>
 returns the handler. Is used in other methods.
 
-`public void broadcast(Handler sender, String msg)`:
+`public void broadcast(Handler sender, String msg)`:<br/>
 A method used to send received messages from one client out to other clients.
 
-`public static String join(String str, Handler handler)`:
+`public static String join(String str, Handler handler)`:<br/>
 Is a method that allows the clients to join specific lobbies.
 
-`public static String join(int id, Handler handler)`:
+`public static String join(int id, Handler handler)`:<br/>
 Is a method that creates the new lobby if it doesn’t exist and sends a message to the user joining the lobby.
 
-`public static String find()`:
+`public static String find()`:<br/>
 Is a method that allows the client to search for available lobbies. If none is found a message is returned.
 
-`public static String create(Handler handler)`:
+`public static String create(Handler handler)`:<br/>
 Is the method that adds the new lobby to the server. The client joins the lobby following the creation.
 
-`public static String leave(Handler handler)`:
+`public static String leave(Handler handler)`:<br/>
  Is a method used to remove clients from lobbies, returns messages depending on, if the client is in a lobby or not.
 
-`public String Date()`:
+`public String Date()`:<br/>
 returns date in String to be used in the broadcast method.
 
 ## Usage
