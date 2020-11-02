@@ -46,6 +46,8 @@ a getter for Lobby
 `public void setLobby(Lobby lobby)`:
 a setter for Lobby 
 
+`public String getFormattedName()`:
+
 ## Usage
 Missing Description
 ```java
