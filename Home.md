@@ -12,22 +12,24 @@ The goal of this specific mini-project is to build a real-time server supporting
 When the server is running there is no need for further action. The next step is to run the client.
 
 ### [NetworkService.java](https://github.com/niiicolai/med3-miniproject-server/wiki/NetworkService.java)
-Missing description
+The NetworkService class is where the server-side of the socket is programmed, here a socket is instantiated and bound to a port to communicate with the client.
 
 ### [Handler.java](https://github.com/niiicolai/med3-miniproject-server/wiki/Handler.java)
-Missing description
+The Handler receives, processes, and writes out messages based on what is received from the client.
 
 ### [CommandHandler.java](https://github.com/niiicolai/med3-miniproject-server/wiki/CommandHandler.java)
-Missing description
+The CommandHandler.java class processes all the messages received to the handler from the client and calls the appropriate functions from other classes in order to execute the commands when asked for by the handler.
 
 ### [Lobby.java](https://github.com/niiicolai/med3-miniproject-server/wiki/Lobby.java)
-Missing description
+The lobby class handles communication to the clients that are connected to the server that wishes to join a lobby, create a lobby, leave a lobby or find lobbies.
 
 ## [SCRUM](https://github.com/niiicolai/med3-miniproject-server/wiki/SCRUM)
 SCRUM is used to manage this project, a more specified description of the process can be seen on the SCRUM page.
 
 ## [Communication Protocol](https://github.com/niiicolai/med3-miniproject-server/wiki/Communication-Protocol)
 Missing description
+
+### UML class diagram
 
 ### UML Use case diagram
 <a href="https://ibb.co/KD6k6SV"><img src="https://i.ibb.co/qCBfBVm/Use-case-diagram.png" alt="Use-case-diagram" border="0"></a>
