@@ -11,14 +11,20 @@ The goal of this specific mini-project is to build a real-time server supporting
 
 When the server is running there is no need for further action. The next step is to run the client.
 
-### NetworkService.java
+### [NetworkService.java](https://github.com/niiicolai/med3-miniproject-server/wiki/NetworkService.java)
 Missing description
 
-### Handler.java
+### [Handler.java](https://github.com/niiicolai/med3-miniproject-server/wiki/Handler.java)
 Missing description
 
-### CommandHandler.java
+### [CommandHandler.java](https://github.com/niiicolai/med3-miniproject-server/wiki/CommandHandler.java)
 Missing description
+
+### [Lobby.java](https://github.com/niiicolai/med3-miniproject-server/wiki/Lobby.java)
+Missing description
+
+## [SCRUM](https://github.com/niiicolai/med3-miniproject-server/wiki/SCRUM)
+SCRUM is used to manage this project, a more specified description of the process can be seen on the SCRUM page.
 
 ## [Communication Protocol](https://github.com/niiicolai/med3-miniproject-server/wiki/Communication-Protocol)
 Missing description
