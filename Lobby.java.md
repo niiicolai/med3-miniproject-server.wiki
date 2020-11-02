@@ -78,4 +78,4 @@ public static ArrayList<Lobby> lobbies = new ArrayList<Lobby>();
 ```
 
 ## UML Lobby Class diagram
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/5nXWYgm/Lobby-class-diagram.png" alt="Lobby-class-diagram" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/8mc7Sr2/Lobby-class-diagram.png" alt="Lobby-class-diagram" border="0"></a>
