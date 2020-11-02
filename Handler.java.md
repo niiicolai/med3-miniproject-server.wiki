@@ -1,5 +1,14 @@
-Summary: The Handler recieves, processes and writes out messages based on what is recieved from the client.
+## Summary
+The Handler recieves, processes and writes out messages based on what is recieved from the client.
 
+## Dependencies
+Missing Description
+
+## Constructors
+`public Handler(int id, Socket socket)`: 
+Is the handler constructor that includes the socket endpoint, so it can be called upon with the same identification number. 
+
+## Properties
 `private Socket socket`: 
 Is an endpoint for a two way communication, usually from a client and a server, which has an identification number of which it can respond to.
 
@@ -18,9 +27,7 @@ here writer is declared as type PrintWriter. this field is used in the Handlers 
 `private Lobby lobby = null`:
 this lobby field is declared null, so the program has a value to start from when the program is first opened up and no lobbies are used. 
 
-`public Handler(int id, Socket socket)`: 
-Is the handler constructor that includes the socket endpoint, so it can be called upon with the same identification number. 
-
+## Methods
 `public void run()`: 
 Is a method from the runnable interface that creates a thread causing the `run()` method to seperately execute a thread.
 
@@ -39,5 +46,11 @@ a getter for Lobby
 `public void setLobby(Lobby lobby)`:
 a setter for Lobby 
 
-### UML Class diagram
+## Usage
+Missing Description
+```java
+//Example code goes here
+```
+
+## UML Class diagram
 <a href="https://ibb.co/xDbmpmb"><img src="https://i.ibb.co/kxT3R3T/handler-uml.png" alt="handler-uml" border="0"></a>
