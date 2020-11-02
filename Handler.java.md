@@ -2,7 +2,7 @@
 The Handler recieves, processes and writes out messages based on what is recieved from the client.
 
 ## Dependencies
-Handler is dependent on Networkservice
+Handler is dependent on Networkservice, Handler is created on connection
 
 ## Constructors
 `public Handler(int id, Socket socket)`: 
@@ -52,7 +52,10 @@ a getter for the string formattedName
 ## Usage
 Missing Description
 ```java
-//Example code goes here
+Handler(int id, Socket socket) throws IOException {
+		this.id = id;
+		this.socket = socket;
+		this.writer = new PrintWriter(socket.getOutputStream(), true);
 ```
 
 ## UML Class diagram
