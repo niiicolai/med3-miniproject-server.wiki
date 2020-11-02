@@ -9,6 +9,12 @@ NetworkService needs a port from the client to connect
 is the NetworkService constructor with the arguments port and poolSize, it binds the serversocket to a port with poolsize to create a thread pool.
 
 ## Properties
+`private static final String serverStartLogMsg`:<br/>
+Used to display a message within the server's console about the server has started.
+
+`private static final String serverConnectionLogMsg`:<br/>
+Used to display a message within the server's console about a new client joined the server.
+
 `private ServerSocket serverSocket`: 
 Server socket which is used to bind to a specific port from the client.
 
