@@ -58,27 +58,10 @@ a getter for the string formattedName
 ## Usage
 when networkservice is up and running, a handler is created, the handler processes and writes the messages that comes from the client, all the processes that come from the client to the handler are proceeded through the Commandhandler
 ```java
-Handler(int id, Socket socket) throws IOException {
-		this.id = id;
-		this.socket = socket;
-		this.writer = new PrintWriter(socket.getOutputStream(), true);
-
-public void run() {
-		try {
-			// Instanced inStream, outStream and cmdHandler
-			var inStream = new DataInputStream(socket.getInputStream());
-			var cmdHandler = new CommandHandler();
-
-			// Loop for when cmdHandler is stopped
-			while (!cmdHandler.isStopped()) {
-
-// read client message from instream to clientMsg
-				clientMsg = inStream.readUTF();
-				// read severMsg from cmDHandler process to serverMsg
-				serverMsg = cmdHandler.process(clientMsg, this);
-				// Use outStream to write server message to client
-				if (serverMsg.length() > 0) {
-					message(serverMsg);
+// id = int, socket = Socket
+var handler = new Handler(id, socket);
+var thread = new Thread(handler);
+thread.start();
 ```
 
 ## UML Class diagram
