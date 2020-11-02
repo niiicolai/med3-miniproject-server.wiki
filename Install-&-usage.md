@@ -1,6 +1,6 @@
 ## Installing the server
 
-1. Download the Server.jar file.
+1. Download the [latest release](https://github.com/niiicolai/med3-miniproject-server/releases/tag/v0.1-alpha) of Server.jar file.
 2. The Server.jar file should be placed in a folder on your desktop together with the client.
 3. Make sure that java is installed since not having it installed could cause some problems.
 4. Open the start menu. type in "cmd" and press enter. 
