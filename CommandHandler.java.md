@@ -12,6 +12,48 @@ Is the CommandHandler's no-arg constructor which does not accept any parameters.
 `private boolean stopped`:
 is the boolean which states whether the process is done or not.
 
+`private static final String invalidCommandMsg`:
+Invalid command error message.
+
+`private static final String cmdClientNum`:
+Present client number message.
+
+`private static final String cmdUsername`:
+Present username message.
+
+`private static final String cmdNoLobby`:
+Notify of no lobbies message.
+
+`private static final String cmdLobbyCommands`:
+Presentation of lobby commands.
+
+`private static final String cmdLeave`:
+Notify of client leaving message.
+
+`private static final String cmdMenuCommands`:
+Prestation of menu commands.
+
+`private static final String cmdCreate`:
+Presents the `create` command.
+
+`private static final String cmdJoin`:
+Presents the `join` command.
+
+`private static final String cmdFind`:
+Presents the `find` command.
+
+`private static exit String cmdExit`:
+Presents the `exit` command.
+
+`private static final String newLine`:
+creates a new line.
+
+`private static final String newLineSpace`:
+creates a new line and a space of when not possible with a string.
+
+`private static final String newLineSpaceDouble`:
+creates a two new lines and a space of when not possible with a string.
+
 ## Methods
 `public String process(String stringCmd, Handler handler)`: 
 Is the method that processes the client message written in the terminal and sent to the server.
