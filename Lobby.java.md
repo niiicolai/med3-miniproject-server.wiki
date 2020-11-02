@@ -1,5 +1,5 @@
 ## Class summary
-The lobby class handles communication to the clients that are connected to the server that wish to join a lobby, create a lobby, leave a lobby or find lobbies.
+The lobby class handles communication to the clients that are connected to the server that wishes to join a lobby, create a lobby, leave a lobby, or find lobbies.
 
 ## Dependencies
 This class requires the `Handler.java` class, it does not function without it.
@@ -13,13 +13,13 @@ Is the constructor for the Lobby class. Contains the id for the individual lobbi
 Is an integer that is used to declare the individual id to the different lobbies
 
 `public static int nextID`:
-Is a unique integer assigned for the lobby when it is created.
+A unique integer assigned for the lobby when it is created.
 
 `public static ArrayList<Handler> handlers`:
-Is an array containing the Handler class.
+An array containing the Handler class.
 
 `public static ArrayList<lobby> Lobbies`:
-Is an array containing the Lobby class.
+An array containing the Lobby class.
 
 ## Methods
 `public getID()`:
@@ -29,7 +29,7 @@ Getter for the id. Is used by other classes.
 returns the handler. Is used in other methods.
 
 `public void broadcast(Handler sender, String msg)`:
-Is a method used to send received messages from one client out to other clients.
+A method used to send received messages from one client out to other clients.
 
 `public static String join(String str, Handler handler)`:
 Is a method that allows the clients to join specific lobbies.
@@ -78,4 +78,4 @@ public static ArrayList<Lobby> lobbies = new ArrayList<Lobby>();
 ```
 
 ## UML Lobby Class diagram
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/8mc7Sr2/Lobby-class-diagram.png" alt="Lobby-class-diagram" border="0"></a>
+![UML Class Diagram](https://i.ibb.co/dfZm6qM/ll.jpg)
