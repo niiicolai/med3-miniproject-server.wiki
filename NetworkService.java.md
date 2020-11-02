@@ -2,7 +2,7 @@
 The NetworkService class is where the server side of the socket is programmed, here a socket is instantiated and bound to a port to communicate with the client. 
 
 ## Dependencies
-Missing description
+NetworkService needs a port from the client to start
 
 ## Constructors
 `public NetworkService(int port, int poolSize)`: 
@@ -23,6 +23,12 @@ Is a method from the runnable interface that creates a thread causing the run() 
 Missing description
 ```java
 // Example code goes here
+	public NetworkService(int port, int poolSize)
+			throws IOException {
+		serverSocket = new ServerSocket(port);
+		executorService = Executors.newFixedThreadPool(poolSize);
+	}
+
 ```
 ### UML Class diagram
 <a href="https://ibb.co/YkNB2mr"><img src="https://i.ibb.co/QNJv9L5/networkservice-uml.png" alt="networkservice-uml" border="0"></a>
