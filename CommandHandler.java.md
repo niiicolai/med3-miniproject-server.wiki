@@ -2,7 +2,7 @@
 The CommandHandler.java class processes all the messages recieved to the handler from the client and calls the appropiate functions from other classes in order to execute the commands when asked for by the handler.   
 
 ## Dependencies
-This class requires the `Handler.java` class and cannot be used without it.
+This class requires the `Handler.java` and `Lobby.java` class and cannot be used without them.
 
 ## Constructors
 `public CommandHandler()`: 
