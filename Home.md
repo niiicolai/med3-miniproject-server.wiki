@@ -1,7 +1,7 @@
 This repository contains the code for the server for the mini-project.
 The goal of this specific mini-project is to build a real-time server supporting 3+ clients that can communicate with each other. The client should be able to create, join, find, and close a lobby. A lobby represents a broadcast room for a specific group of clients, and a client may therefore only be able to communicate with other clients in the same lobby.
 
-## [Client](https://github.com/niiicolai/med3-miniproject-client)
+### [Client](https://github.com/niiicolai/med3-miniproject-client)
 A link to the client's repository.
 
 ### [Install & usage](https://github.com/niiicolai/med3-miniproject-server/wiki/Install-&-usage)
