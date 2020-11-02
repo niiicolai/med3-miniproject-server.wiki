@@ -7,6 +7,12 @@ A link to the client's wiki.
 ### [Install & usage](https://github.com/niiicolai/med3-miniproject-server/wiki/Install-&-usage)
 A description of how to download, install, and use the server.
 
+## [SCRUM](https://github.com/niiicolai/med3-miniproject-server/wiki/SCRUM)
+SCRUM is used to manage this project, a more specified description of the process can be seen on the SCRUM page.
+
+## [Communication Protocol](https://github.com/niiicolai/med3-miniproject-server/wiki/Communication-Protocol)
+Missing description
+
 ### [NetworkService.java](https://github.com/niiicolai/med3-miniproject-server/wiki/NetworkService.java)
 The NetworkService class is where the server-side of the socket is programmed, here a socket is instantiated and bound to a port to communicate with the client.
 
@@ -19,17 +25,11 @@ The CommandHandler.java class processes all the messages received to the handler
 ### [Lobby.java](https://github.com/niiicolai/med3-miniproject-server/wiki/Lobby.java)
 The lobby class handles communication to the clients that are connected to the server that wishes to join a lobby, create a lobby, leave a lobby or find lobbies.
 
-## [SCRUM](https://github.com/niiicolai/med3-miniproject-server/wiki/SCRUM)
-SCRUM is used to manage this project, a more specified description of the process can be seen on the SCRUM page.
+## [UML Class diagram](https://github.com/niiicolai/med3-miniproject-server/wiki/UML-Class-diagram)
+A link to the server's Class diagram.
 
-## [Communication Protocol](https://github.com/niiicolai/med3-miniproject-server/wiki/Communication-Protocol)
-Missing description
+## [UML Use Case diagram](https://github.com/niiicolai/med3-miniproject-server/wiki/UML-Use-Case-diagram)
+A link to the server's Use Case diagram.
 
-## UML class diagram
-<a href="https://ibb.co/Tv12qNJ"><img src="https://i.ibb.co/HFC4p9R/Server-Class-diagram.png" alt="Server-Class-diagram" border="0"></a>
-
-## UML Use case diagram
-<a href="https://ibb.co/KD6k6SV"><img src="https://i.ibb.co/qCBfBVm/Use-case-diagram.png" alt="Use-case-diagram" border="0"></a>
-
-## UML sequence diagram
-<a href="https://ibb.co/qxVZYf8"><img src="https://i.ibb.co/QXt5vRV/Server-Sequence-Diagram.png" alt="Server-Sequence-Diagram" border="0"></a>
+## [UML Sequence diagram](https://github.com/niiicolai/med3-miniproject-server/wiki/UML-sequence-diagram)
+A link to the server's Sequence diagram.
