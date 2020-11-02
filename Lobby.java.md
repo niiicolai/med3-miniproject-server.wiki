@@ -2,7 +2,7 @@
 The lobby class handles communication to the clients that are connected to the server that wish to join a lobby, create a lobby, leave a lobby or find lobbies.
 
 ## Dependencies
-The class does not function without the Handler class since functions are called.
+This class is dependent on the `Handler.java` class.
 
 ## Constructors
 `public Lobby()`: 
