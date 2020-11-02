@@ -48,4 +48,4 @@ System.out.println(reponse); // #=> "Welcome to lobby x"
 ```
 
 ## UML Class diagram
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/DtZtwvL/Command-Handler-class-diagram.png" alt="Command-Handler-class-diagram" border="0"></a>
+<a href="https://ibb.co/kcwYZyz"><img src="https://i.ibb.co/3hjtKsV/Commandhandler.png" alt="Commandhandler" border="0"></a>
