@@ -1,7 +1,7 @@
 This repository contains the code for the server for the mini-project.
 The goal of this specific mini-project is to build a real-time server supporting 3+ clients that can communicate with each other. The client should be able to create, join, find, and close a lobby. A lobby represents a broadcast room for a specific group of clients, and a client may therefore only be able to communicate with other clients in the same lobby.
 
-### Install & usage
+### [Install & usage](https://github.com/niiicolai/med3-miniproject-server/wiki/Install-&-usage)
 1. Download the Server.jar file. (Write where it should be downloaded from)
 2. The Server.jar file should be placed in a folder on your desktop together with the Client.
 3. Make sure that java is installed since not having it installed could cause some problems.
