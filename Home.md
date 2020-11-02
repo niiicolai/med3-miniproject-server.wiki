@@ -29,4 +29,4 @@ Missing description
 <a href="https://ibb.co/KD6k6SV"><img src="https://i.ibb.co/qCBfBVm/Use-case-diagram.png" alt="Use-case-diagram" border="0"></a>
 
 ## UML sequence diagram
-Missing diagram
+<a href="https://ibb.co/qxVZYf8"><img src="https://i.ibb.co/QXt5vRV/Server-Sequence-Diagram.png" alt="Server-Sequence-Diagram" border="0"></a>
