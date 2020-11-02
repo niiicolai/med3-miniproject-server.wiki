@@ -9,3 +9,9 @@
 
 ## Server usage
 The server does not have any real use except being started as stated above. If the server is running the client can be started.
+
+## Demo
+The client repository contains a demo of the final result.
+1. [Open the video at the file location](https://github.com/niiicolai/med3-miniproject-client/blob/main/Demo.mp4)
+2. Press the "Download" button to save it as a local file
+3. Open it using a video player software
