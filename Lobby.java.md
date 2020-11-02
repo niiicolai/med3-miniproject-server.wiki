@@ -50,7 +50,7 @@ Is the method that adds the new lobby to the server. The client joins the lobby 
 returns date in String to be used in the broadcast method.
 
 ## Usage
-When using the Lobby class, an instance of the class is created with an id, there is no, no-arg constructor. An ArrayList is created with the handler class objects. When using the Lobby class, the methods will be called corresponding to the input given by the client. This means that the Lobby class will open a new lobby close a lobby, join a lobby, or leave a lobby if it is what the client gives in input commands. This response will be sent to the client through the CommandHandler.
+When using the Lobby class, an instance of the class is created with an id. An ArrayList is created with the handler class objects. When using the Lobby class, the methods will be called corresponding to the input given by the client. This means that the Lobby class will open a new lobby close a lobby, join a lobby, or leave a lobby if it is what the client gives in input commands. This response will be sent to the client through the CommandHandler.
 ```java
 public ArrayList<Handler> handlers = new ArrayList<Handler>();
 public static ArrayList<Lobby> lobbies = new ArrayList<Lobby>();
