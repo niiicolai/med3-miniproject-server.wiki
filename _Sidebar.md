@@ -25,4 +25,7 @@
   - [ClientThread.Java](https://github.com/niiicolai/med3-miniproject-client/wiki/ClientThread.Java)
   - [Write.java](https://github.com/niiicolai/med3-miniproject-client/wiki/Write.java)
   - [Read.java](https://github.com/niiicolai/med3-miniproject-client/wiki/Write.java)
+  - [UML Class diagram](https://github.com/niiicolai/med3-miniproject-client/wiki/UML-Class-diagram)
+  - [UML Use Case diagram](https://github.com/niiicolai/med3-miniproject-client/wiki/UML-Use-Case-diagram)
+  - [UML Sequence diagram](https://github.com/niiicolai/med3-miniproject-client/wiki/UML-sequence-diagram)
 
