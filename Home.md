@@ -9,6 +9,7 @@ The goal of this specific mini-project is to build a real-time server supporting
 5. In the cmd type in "java -jar C:\Users\your_Username_here\Desktop\Name_of_folder_here\Server.jar".
 6. The Server is now running. Note that the server needs to be started before the client.
 
+When the server is running there is no need for further action. The next step is to run the client.
 
 ### NetworkService.java
 Missing description
