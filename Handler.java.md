@@ -56,7 +56,7 @@ a setter for Lobby
 a getter for the string formattedName
 
 ## Usage
-when networkservice is up and running, a handler is created, the handler processes and writes the messages that comes from the client, all the processes that come from the client to the handler are proceeded through the Commandhandler
+When networkservice is up and running, a handler is created, the handler processes and writes the messages that comes from the client, all the processes that come from the client to the handler are proceeded through the Commandhandler
 ```java
 // id = int, socket = Socket
 var handler = new Handler(id, socket);
