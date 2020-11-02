@@ -9,6 +9,9 @@ Handler is dependent on Networkservice, Handler is created on connection
 Is the handler constructor that includes the socket endpoint, so it can be called upon with the same identification number. 
 
 ## Properties
+`private static final String serverQuitLogMsg`:<br/>
+Used to display a message within the server's console about a client left the server.
+
 `private Socket socket`: 
 Is an endpoint for a two way communication, usually from a client and a server, which has an identification number of which it can respond to.
 
