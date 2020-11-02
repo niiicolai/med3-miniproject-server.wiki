@@ -29,10 +29,10 @@ SCRUM is used to manage this project, a more specified description of the proces
 ## [Communication Protocol](https://github.com/niiicolai/med3-miniproject-server/wiki/Communication-Protocol)
 Missing description
 
-### UML class diagram
+## UML class diagram
 
-### UML Use case diagram
+## UML Use case diagram
 <a href="https://ibb.co/KD6k6SV"><img src="https://i.ibb.co/qCBfBVm/Use-case-diagram.png" alt="Use-case-diagram" border="0"></a>
 
-### UML sequence diagram
+## UML sequence diagram
 Missing diagram
