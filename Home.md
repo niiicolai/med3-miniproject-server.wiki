@@ -30,7 +30,7 @@ SCRUM is used to manage this project, a more specified description of the proces
 Missing description
 
 ## UML class diagram
-<a href="https://ibb.co/JrnsVpQ"><img src="https://i.ibb.co/TPcg60L/server-class-diagram1.png" alt="server-class-diagram1" border="0"></a>
+<a href="https://ibb.co/Tv12qNJ"><img src="https://i.ibb.co/HFC4p9R/Server-Class-diagram.png" alt="Server-Class-diagram" border="0"></a>
 
 ## UML Use case diagram
 <a href="https://ibb.co/KD6k6SV"><img src="https://i.ibb.co/qCBfBVm/Use-case-diagram.png" alt="Use-case-diagram" border="0"></a>
