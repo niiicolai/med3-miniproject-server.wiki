@@ -25,4 +25,4 @@ Missing description
 // Example code goes here
 ```
 ### UML Class diagram
-<a href="https://ibb.co/YkNB2mr"><img src="https://i.ibb.co/QNJv9L5/networkservice-uml.png" alt="networkservice-uml" border="0"></a>
+<a href="https://ibb.co/B3Dz9W4"><img src="https://i.ibb.co/xLvCN9m/networkservice.png" alt="networkservice" border="0"></a>
