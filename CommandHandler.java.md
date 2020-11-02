@@ -1,12 +1,18 @@
-### Class Summary
+## Class Summary
 The CommandHandler.java class processes all the messages recieved to the handler from the client and calls the appropiate functions from other classes in order to execute the commands when asked for by the handler.   
 
-`private boolean stopped`:
-is the boolean which states whether the process is done or not.
+## Dependencies
+This class requires the `Handler.java` class and cannot be used without it.
 
+## Constructors
 `public CommandHandler()`: 
 Is the CommandHandler's no-arg constructor which does not accept any parameters. 
 
+## Properties
+`private boolean stopped`:
+is the boolean which states whether the process is done or not.
+
+## Methods
 `public String process(String stringCmd, Handler handler)`: 
 Is the method that processes the client message written in the terminal and sent to the server.
 
@@ -29,7 +35,7 @@ Is a function that sets stopped to true, and returns "Goodbye" as a message to t
 `public boolean isStopped()`: 
 is a function that returns true if recieved the Exit method from the client.
 
-### Example on how to use CommandHandler class
+## Usage
 
 When using the CommandHandler, it requires to make an instance of the class and get a response by calling the process method by a command and handler. When using the process function, the handler will join, create or leave a lobby or exit the server depending on what the command string is recieved to the process function. When run, the process function will return a response which normally would be sent to the client. 
 
@@ -41,5 +47,5 @@ var response = cmdHandler.process(command, handler);
 System.out.println(reponse); // #=> "Welcome to lobby x"
 ```
 
-### UML Class diagram
+## UML Class diagram
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/DtZtwvL/Command-Handler-class-diagram.png" alt="Command-Handler-class-diagram" border="0"></a>
