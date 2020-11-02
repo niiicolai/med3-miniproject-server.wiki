@@ -2,7 +2,7 @@
 The lobby class handles communication to the clients that are connected to the server that wish to join a lobby, create a lobby, leave a lobby or find lobbies.
 
 ## Dependencies
-This class is dependent on the `Handler.java` class.
+This class requires the `Handler.java` class, it does not function without it.
 
 ## Constructors
 `public Lobby()`: 
@@ -44,7 +44,7 @@ Is a method that allows the client to search for available lobbies. If none is f
 Is the method that adds the new lobby to the server. The client joins the lobby following the creation.
 
 `public static String leave(Handler handler)`:
- Is a method used to remove clients from lobbies, returns messages depending if the client is in a lobby or not.
+ Is a method used to remove clients from lobbies, returns messages depending on, if the client is in a lobby or not.
 
 `public String Date()`:
 returns date in String to be used in the broadcast method.
