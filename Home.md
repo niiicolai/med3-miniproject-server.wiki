@@ -20,6 +20,9 @@ Missing description
 ### CommandHandler.java
 Missing description
 
+## [Communication Protocol](https://github.com/niiicolai/med3-miniproject-server/wiki/Communication-Protocol)
+Missing description
+
 ### UML Use case diagram
 <a href="https://ibb.co/KD6k6SV"><img src="https://i.ibb.co/qCBfBVm/Use-case-diagram.png" alt="Use-case-diagram" border="0"></a>
 
