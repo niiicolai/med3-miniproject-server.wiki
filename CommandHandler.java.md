@@ -71,7 +71,7 @@ Specifically it checks if the client is in a lobby and is with an ID, and respon
 `private String help(Handler handler)`: 
 Is a function that returns a message to client which includes all the command instructions available.
 
-`private String stop(Handler handler)`: 
+`public String stop(Handler handler)`: 
 Is a function that sets stopped to true, and returns "Goodbye" as a message to the client as well as attempting to leave any current lobby.
 
 `public boolean isStopped()`: 
