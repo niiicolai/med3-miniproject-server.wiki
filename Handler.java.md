@@ -56,4 +56,4 @@ Missing Description
 ```
 
 ## UML Class diagram
-<a href="https://ibb.co/xDbmpmb"><img src="https://i.ibb.co/kxT3R3T/handler-uml.png" alt="handler-uml" border="0"></a>
+<a href="https://ibb.co/6nfFTcH"><img src="https://i.ibb.co/cg7QZK6/Handler.png" alt="Handler" border="0"></a>
