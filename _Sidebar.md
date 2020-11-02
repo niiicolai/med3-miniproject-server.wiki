@@ -10,6 +10,9 @@
   - [Handler.java](https://github.com/niiicolai/med3-miniproject-server/wiki/Handler.java)
   - [CommandHandler.java](https://github.com/niiicolai/med3-miniproject-server/wiki/CommandHandler.java)
   - [Lobby.java](https://github.com/niiicolai/med3-miniproject-server/wiki/Lobby.java)
+  - [UML Class diagram](https://github.com/niiicolai/med3-miniproject-server/wiki/UML-Class-diagram)
+  - [UML Use Case diagram](https://github.com/niiicolai/med3-miniproject-server/wiki/UML-Use-Case-diagram)
+  - [UML Sequence diagram](https://github.com/niiicolai/med3-miniproject-server/wiki/UML-sequence-diagram)
 
 ---
 
