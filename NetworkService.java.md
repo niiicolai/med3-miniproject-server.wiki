@@ -45,4 +45,4 @@ try {
 }
 ```
 ### UML Class diagram
-<a href="https://ibb.co/B3Dz9W4"><img src="https://i.ibb.co/xLvCN9m/networkservice.png" alt="networkservice" border="0"></a>
+![UML Class Diagram](https://i.ibb.co/GdHLKby/ns.jpg)
