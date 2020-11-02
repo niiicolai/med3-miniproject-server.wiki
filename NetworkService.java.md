@@ -22,7 +22,10 @@ Is a method from the runnable interface that creates a thread causing the run() 
 ## Usage
 Missing description
 ```java
-// Example code goes here
+public NetworkService(int port, int poolSize) throws IOException {
+		serverSocket = new ServerSocket(port);
+		executorService = Executors.newFixedThreadPool(poolSize);
+	}
 ```
 ### UML Class diagram
 <a href="https://ibb.co/B3Dz9W4"><img src="https://i.ibb.co/xLvCN9m/networkservice.png" alt="networkservice" border="0"></a>
