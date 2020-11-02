@@ -23,12 +23,13 @@ Is a method from the runnable interface that creates a thread causing the run() 
 Missing description
 ```java
 // Example code goes here
-	public NetworkService(int port, int poolSize)
-			throws IOException {
-		serverSocket = new ServerSocket(port);
-		executorService = Executors.newFixedThreadPool(poolSize);
-	}
-
+	for(;;) {
+				var nextSocket = serverSocket.accept();
+				var handler = new Handler(nextID, nextSocket);				
+				executorService.execute(handler);
+				handler.message("Welcome to the server, Client no."+nextID+" - Current number of lobbies: " + Lobby.lobbies.size());
+				nextID = nextID+1;	
+			}
 ```
 ### UML Class diagram
 <a href="https://ibb.co/YkNB2mr"><img src="https://i.ibb.co/QNJv9L5/networkservice-uml.png" alt="networkservice-uml" border="0"></a>
