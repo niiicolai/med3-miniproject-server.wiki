@@ -27,6 +27,12 @@ here writer is declared as type PrintWriter. this field is used in the Handlers 
 `private Lobby lobby = null`:
 this lobby field is declared null, so the program has a value to start from when the program is first opened up and no lobbies are used. 
 
+`private String formattedName`:
+formattedName string
+
+`private static final String handlerWelcomeMsg`:
+a string which is used for welcome to the server message
+
 ## Methods
 `public void run()`: 
 Is a method from the runnable interface that creates a thread causing the `run()` method to seperately execute a thread.
@@ -50,12 +56,29 @@ a setter for Lobby
 a getter for the string formattedName
 
 ## Usage
-Missing Description
+when networkservice is up and running, a handler is created, the handler processes and writes the messages that comes from the client, all the processes that come from the client to the handler are proceeded through the Commandhandler
 ```java
 Handler(int id, Socket socket) throws IOException {
 		this.id = id;
 		this.socket = socket;
 		this.writer = new PrintWriter(socket.getOutputStream(), true);
+
+public void run() {
+		try {
+			// Instanced inStream, outStream and cmdHandler
+			var inStream = new DataInputStream(socket.getInputStream());
+			var cmdHandler = new CommandHandler();
+
+			// Loop for when cmdHandler is stopped
+			while (!cmdHandler.isStopped()) {
+
+// read client message from instream to clientMsg
+				clientMsg = inStream.readUTF();
+				// read severMsg from cmDHandler process to serverMsg
+				serverMsg = cmdHandler.process(clientMsg, this);
+				// Use outStream to write server message to client
+				if (serverMsg.length() > 0) {
+					message(serverMsg);
 ```
 
 ## UML Class diagram
