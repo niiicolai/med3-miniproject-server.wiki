@@ -1,1 +1,1 @@
-<a href="https://ibb.co/qxVZYf8"><img src="https://i.ibb.co/QXt5vRV/Server-Sequence-Diagram.png" alt="Server-Sequence-Diagram" border="0"></a>
+<a href="https://ibb.co/QKsBMJq"><img src="https://i.ibb.co/TgzXtwn/Copy-of-Server-Sequence-Diagram.png" alt="Copy-of-Server-Sequence-Diagram" border="0"></a>
