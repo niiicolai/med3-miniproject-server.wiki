@@ -52,29 +52,11 @@ returns date in String to be used in the broadcast method.
 ## Usage
 When using the Lobby class, an instance of the class is created with an id. An ArrayList is created with the handler class objects. When using the Lobby class, the methods will be called corresponding to the input given by the client. This means that the Lobby class will open a new lobby close a lobby, join a lobby, or leave a lobby if it is what the client gives in input commands. This response will be sent to the client through the CommandHandler.
 ```java
-public ArrayList<Handler> handlers = new ArrayList<Handler>();
-public static ArrayList<Lobby> lobbies = new ArrayList<Lobby>();
+var serverMsg = Lobby.create(handler);
+var serverMsg2 = Lobby.leave(handler);
 
-	public static String join(int id, Handler handler) {
-		Lobby newLobby = null;
-		for (int i = 0; i < lobbies.size(); i++) {
-			var iLobby = lobbies.get(i);
-			if (iLobby.getID() == id) {
-				newLobby = iLobby;
-				break;
-			}
-		}
-
-		if (newLobby != null) {
-			newLobby.broadcast(handler, "joined the lobby");
-
-			handler.setLobby(newLobby);
-			newLobby.getHandlers().add(handler);
-			return "Welcome to lobby " + newLobby.getID();
-		} else {
-			return "Lobby not found!";
-		}
-	}
+System.out.println(serverMsg); // => welcome to lobby x
+System.out.println(serverMsg2); // => Quitted lobby
 ```
 
 ## UML Lobby Class diagram
